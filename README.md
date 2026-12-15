@@ -19,7 +19,7 @@ it exactly like a real API model — including tool calls.**
 
 ## 🎁 DON'T HAVE MUSE YET? CLAIM A 1 BILLION TOKEN BONUS
 
-### Referral code: `MZMT4Y`
+### Referral code: `46QZH8`
 
 Redeem this code in Muse Settings **within 48 hours after joining** and
 we both receive **1 billion Muse tokens**.
